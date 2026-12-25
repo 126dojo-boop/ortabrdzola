@@ -10,6 +10,7 @@ It stands on the work of others, with thanks:
 5. "Sachidao", the traditional Georgian wrestling tune. Our own performance made by the program, no recording is used.
    The melody follows the notation in "Georgian Folk Instrumental Music" (N. Valishvili, S. Kotrikadze, Tbilisi 2023), no. 34:
    played by Amiran Tetradze, village Dighomi, written down by Kakhi Rosebashvili in 1955.
+6. The map of Georgia. Borders and waters: Natural Earth (public domain). Heights: SRTM and GMTED2010, courtesy of NASA and the U.S. Geological Survey; ETOPO1, courtesy of NOAA.
 
 ================================ three.js ================================
 The MIT License
